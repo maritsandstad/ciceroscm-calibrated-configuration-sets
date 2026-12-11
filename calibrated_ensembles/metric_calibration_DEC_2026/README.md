@@ -1,4 +1,4 @@
-#  draw_ipcc_metric_reweighted_500_manifest.json
+#  draw_metric_reweighted_500_manifest.json
 
 This calibration set was created using ciceroscm v2.1.5 (https://doi.org/10.5281/zenodo.25023630) and cscm-calibrate v1.0.0 (https://doi.org/10.5281/zenodo.25098398 ).
 
