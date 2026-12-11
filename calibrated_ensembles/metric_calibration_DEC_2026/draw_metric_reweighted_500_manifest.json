@@ -1,0 +1,94 @@
+{
+  "created": "2026-12-11T05:05:40+00:00",
+  "draw": {
+    "file": "draw_metric_reweighted_500.json",
+    "n": 500,
+    "seed": 10099,
+    "method": "Efraimidis-Spirakis weighted sampling without replacement: u = (int(blake2b-64('{seed}:{sample_id}')) + 0.5) / 2**64, key = log(u) / w, the n largest keys are drawn, in descending key order",
+    "drawn_ids_sha256": "fac68b6a0ee0299e6c570ed5f2768d876eb75215a9d8f878ad8052cf6351cee5"
+  },
+  "weights": {
+    "file": "draw_metric_reweighted_500_weights.npz",
+    "sha256": "7521850c88d8cd7d79c01fdd9e1058f6651bbcb6f46294511d994a17409d7eb6",
+    "effective_samples": 1.0,
+    "kish_effective_samples": 6385.858696844215,
+    "recipe_rcmip3_targets_sha256": "c05930b1a61a1db6c631d77ababd9220739ea6b78fa547f38dde71adb29eb4b0"
+  },
+  "inputs": {
+    "member_targets": {
+      "file": "member_targets.h5",
+      "sha256": "5b2113251dfd2f9113d91aba3ca0f03d5ef399f49366c7057785d90af053a59c"
+    },
+    "sample_ids": {
+      "file": "valid_sample_ids_all_chunks.npy",
+      "sha256": "9c64c0a794e5fa98596a09bfe50938764e2a1ec33f85654c0ae2c16ed521ba5c"
+    },
+    "paramat": {
+      "file": "data_all_targs_paramats.h5",
+      "sha256": "2156c6b09b490af61ed6ef8c7ccf1ac34435a57790619e86ba75fa90a4850f97"
+    },
+    "cmip_prior_sidecar": {
+      "file": "configs_2000000__cmip_prior.csv",
+      "sha256": "d8a6abae596542eb2760eab02e010a5d76d78d41887bbfda9d9f7bf5b540939e"
+    },
+    "run_provenance": {
+      "file": "provenance.json",
+      "sha256": "1413432764e62352e87363d483d013351355d4058880c2479435039ac270cb57"
+    },
+    "ar7_targets": {
+      "file": "ar7_targets.csv",
+      "sha256": "10e7450a7a82d03d3157083a1da449b26ef5e5e359ce3922842b144a158b9273"
+    },
+    "chain_samples": {
+      "file": "baseline_joint_ecs_tcr_tcre_samples.csv",
+      "sha256": "5c7015a4cf655ccd9e09b2663909bbc1c3464e85e4ff7d155694e2cd1908e7ec"
+    }
+  },
+  "constraint_config": {
+    "set": "2026 updated targets (metric-reweighted)",
+    "start_weights": "CMIP-prior importance weights (configs_2000000__cmip_prior.csv: model_weight; box 1)",
+    "targets": {
+      "GMST": [
+        0.92,
+        1.035,
+        1.191
+      ],
+      "OHC": [
+        278.0,
+        380.0,
+        482.0
+      ],
+      "ERFaer": [
+        -1.78,
+        -1.08,
+        -0.44
+      ],
+      "CO2": [
+        417.36,
+        419.36,
+        421.36
+      ]
+    },
+    "target_samples": "skewnorm_through 5/50/95, 1e5 draws, random_state 43178 + i",
+    "fitted": [
+      "GMST",
+      "OHC",
+      "ERFaer",
+      "CO2"
+    ],
+    "raking": "cscm_calibrate.weighting.rake, 100 bins, 60 iterations",
+    "metric_reweighting": "density_ratio_reweight to baseline_joint_ecs_tcr_tcre_samples.csv (log ECS/TCR/TCRE on GSAT), bandwidth 0.25, 72^3 grid over +-5 chain sd",
+    "chain_mass_uncovered": 0.0902909224358513
+  },
+  "code": {
+    "cscm_calibrate_commit": "860483336f105fd511671262df05aef688d6e34d",
+    "dirty": false,
+    "versions": {
+      "cscm-calibrate": "0.1.0a1",
+      "ciceroscm": null,
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3"
+    }
+  }
+}

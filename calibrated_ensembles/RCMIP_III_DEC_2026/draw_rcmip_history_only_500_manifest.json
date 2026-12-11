@@ -1,0 +1,66 @@
+{
+  "created": "2026-12-11T05:05:37+00:00",
+  "draw": {
+    "file": "draw_rcmip_history_only_500.json",
+    "n": 500,
+    "seed": 10099,
+    "method": "Efraimidis-Spirakis weighted sampling without replacement: u = (int(blake2b-64('{seed}:{sample_id}')) + 0.5) / 2**64, key = log(u) / w, the n largest keys are drawn, in descending key order",
+    "drawn_ids_sha256": "9bc56d4fde60294fad777659ebab8eae460476ce958f9782fd00071e59715992"
+  },
+  "weights": {
+    "file": "draw_rcmip_history_only_500_weights.npz",
+    "sha256": "82c1305124b56dee1d92fcd8c9f0fba818f78218b6b352b4613cbfcc96c4a64a",
+    "effective_samples": 1.0,
+    "kish_effective_samples": 1421.936301789094,
+    "recipe_rcmip3_targets_sha256": "c05930b1a61a1db6c631d77ababd9220739ea6b78fa547f38dde71adb29eb4b0"
+  },
+  "inputs": {
+    "member_targets": {
+      "file": "member_targets.h5",
+      "sha256": "5b2113251dfd2f9113d91aba3ca0f03d5ef399f49366c7057785d90af053a59c"
+    },
+    "sample_ids": {
+      "file": "valid_sample_ids_all_chunks.npy",
+      "sha256": "9c64c0a794e5fa98596a09bfe50938764e2a1ec33f85654c0ae2c16ed521ba5c"
+    },
+    "paramat": {
+      "file": "data_all_targs_paramats.h5",
+      "sha256": "2156c6b09b490af61ed6ef8c7ccf1ac34435a57790619e86ba75fa90a4850f97"
+    },
+    "cmip_prior_sidecar": {
+      "file": "configs_2000000__cmip_prior.csv",
+      "sha256": "d8a6abae596542eb2760eab02e010a5d76d78d41887bbfda9d9f7bf5b540939e"
+    },
+    "run_provenance": {
+      "file": "provenance.json",
+      "sha256": "1413432764e62352e87363d483d013351355d4058880c2479435039ac270cb57"
+    }
+  },
+  "constraint_config": {
+    "set": "RCMIP phase 3 submission (history-only)",
+    "start_weights": "CMIP-prior importance weights (configs_2000000__cmip_prior.csv: model_weight; box 1)",
+    "targets": "rcmip3_targets_v3.0.3.csv via make_constraints_config_from_RCMIP_csv (5-95% bounds)",
+    "fitted": [
+      "GMST",
+      "OHC",
+      "ERFaer",
+      "CO2conc",
+      "Oceancarbon"
+    ],
+    "evaluated_not_fitted": [
+      "Biocarbon"
+    ],
+    "raking": "cscm_calibrate.weighting.rake, 100 bins, 60 iterations"
+  },
+  "code": {
+    "cscm_calibrate_commit": "860483336f105fd511671262df05aef688d6e34d",
+    "dirty": false,
+    "versions": {
+      "cscm-calibrate": "0.1.0a1",
+      "ciceroscm": null,
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3"
+    }
+  }
+}
