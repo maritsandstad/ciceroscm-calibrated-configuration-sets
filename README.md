@@ -10,6 +10,6 @@ Two calibration versions are included in one subfolder each. Both include a pre-
 
 * `RCMIP_III_DEC_2026` includes a calibration based on the RCMIP III protocol targets that are used to produce a reweighted ensemble set from which 500 members have been drawn. The reweighting does not include the RCMIP land carbon sink target, as satisfying both ocean and land carbon sinks simultaneously proved infeasible.
 
-* `metric_calibration_DEC_2026` includes a calibration that was weighted with a slightly updated set of hisotrical targets and also with correlated metric targets for ECS, TCR and TCRE.
+* `metric_calibration_DEC_2026` includes a calibration that was weighted with a slightly updated set of historical targets and also with correlated metric targets for ECS, TCR and TCRE.
 
 In the folders the files that end in `_500.json` are the runnable calibration sets. The files that end in `manifest.json` have run manifest for reproducibility. All inputs and details should then be reproducibile from the correct version of `cscm-calibrate` at least as long as all inputs are available, in which case their provenance can be checked.
