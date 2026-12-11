@@ -1,14 +1,14 @@
 {
   "created": "2026-12-11T05:05:40+00:00",
   "draw": {
-    "file": "draw_ipcc_metric_reweighted_500.json",
+    "file": "draw_metric_reweighted_500.json",
     "n": 500,
     "seed": 10099,
     "method": "Efraimidis-Spirakis weighted sampling without replacement: u = (int(blake2b-64('{seed}:{sample_id}')) + 0.5) / 2**64, key = log(u) / w, the n largest keys are drawn, in descending key order",
     "drawn_ids_sha256": "fac68b6a0ee0299e6c570ed5f2768d876eb75215a9d8f878ad8052cf6351cee5"
   },
   "weights": {
-    "file": "draw_ipcc_metric_reweighted_500_weights.npz",
+    "file": "draw_metric_reweighted_500_weights.npz",
     "sha256": "7521850c88d8cd7d79c01fdd9e1058f6651bbcb6f46294511d994a17409d7eb6",
     "effective_samples": 1.0,
     "kish_effective_samples": 6385.858696844215,
@@ -45,10 +45,10 @@
     }
   },
   "constraint_config": {
-    "set": "IPCC AR7 assessment (metric-reweighted)",
+    "set": "2026 updated targets (metric-reweighted)",
     "start_weights": "CMIP-prior importance weights (configs_2000000__cmip_prior.csv: model_weight; box 1)",
     "targets": {
-      "GMST_ar7": [
+      "GMST": [
         0.92,
         1.035,
         1.191
@@ -63,7 +63,7 @@
         -1.08,
         -0.44
       ],
-      "CO2_ar7": [
+      "CO2": [
         417.36,
         419.36,
         421.36
@@ -71,10 +71,10 @@
     },
     "target_samples": "skewnorm_through 5/50/95, 1e5 draws, random_state 43178 + i",
     "fitted": [
-      "GMST_ar7",
+      "GMST",
       "OHC",
       "ERFaer",
-      "CO2_ar7"
+      "CO2"
     ],
     "raking": "cscm_calibrate.weighting.rake, 100 bins, 60 iterations",
     "metric_reweighting": "density_ratio_reweight to baseline_joint_ecs_tcr_tcre_samples.csv (log ECS/TCR/TCRE on GSAT), bandwidth 0.25, 72^3 grid over +-5 chain sd",

@@ -2,27 +2,14 @@
 
 Data repository for ciceroscm calibrated configuration sets and calibrated ensembles
 
-The configuration file `config_file.json` is used to define and run the calibration, and the resulting ensemble is defined in the `calibrated_ciceroscm_ensemble.json`
+This calibration set includes two calibrated ensembles in the `calibrated_ensembles` directory
 
-The current version was calibrated for RCMIP phase III to run with ciceroscm v.2.1.3 https://doi.org/10.5281/zenodo.23401839.
+Both of these were calibrated to with `ciceroscm` v.2.1.5 https://doi.org/10.5281/zenodo.25023630 and calibrate with v1.0.0 of `cscm-calibrate` https://doi.org/10.5281/zenodo.25098398 
 
-Ensemble files in the `calibrated_ensembles` folder are ensembles calibrated for, used and described in the paper:
-`Pattern effects shift climate sensitivity constraints in simple climate models` Sandstad et al 2026 in prep. The
-filenames correspond to the various calibration setups as described there.
+Two calibration versions are included in one subfolder each. Both include a pre-step to create a prior based on Earth system model results for the energy balance model, followed by a step to prune the ensembles to members that reproduce historical warming reasonably well. After that the two calibrations diverge:
 
-Default dataset was calibrated using the cscm-calibrate setup https://doi.org/10.5281/zenodo.20497648
-Updated calibrations in the `calibrated_ensembles` folder were calibrated using an enhanced and updated version of that https://doi.org/10.5281/zenodo.23395267 
+* `RCMIP_III_DEC_2026` includes a calibration based on the RCMIP III protocol targets that are used to produce a reweighted ensemble set from which 500 members have been drawn. The reweighting does not include the RCMIP land carbon sink target, as satisfying both ocean and land carbon sinks simultaneously proved infeasible.
 
+* `metric_calibration_DEC_2026` includes a calibration that was weighted with a slightly updated set of hisotrical targets and also with correlated metric targets for ECS, TCR and TCRE.
 
-## Driver files
-
-This repository also contains files used to drive the historical experiment to do the calibration
-
-* `gases_vupdate_2024_WMO_added_new.txt` ciceroscm gas parameter file used for the calibration
-* `historical_em_gases_vupdate_2024_WMO_added_new.txt` CMIP7 historical emissions from RCMIP phase III on ciceroscm format
-* `historical_conc_gases_vupdate_2024_WMO_added_new.txt` CMIP7 historical concentrations from RCMIP phase III on ciceroscm format 
-* `natemis_CH4_ode_method_from_March2026_vupdate_2024_WMO_added_new.txt` natural emissions of CH4 calculated to match historical concentrations
-* `natemis_N2O_ode_method_from_March2026_vupdate_2024_WMO_added_new.txt`natural emissions N2O calculated to match historical concentrations
-* `solar_RCMIP_historical_RCMIP3.txt` CMIP7 historical (and future projections of) annual solar forcing from RCMIP phase III on ciceroscm format
-* `VOLC_RCMIP_historical_RCMIP3.txt` CMIP7 historical (and future projections of) annual volcanic forcing (on monthly format) from RCMIP phase III on ciceroscm format
-* `LUCalbedo_RCMIP_historical_RCMIP3.txt` CMIP7 historical (and future projections of) annual volcanic forcing from RCMIP phase III on ciceroscm format (sum of land use albedo and irrigation)
+In the folders the files that end in `_500.json` are the runnable calibration sets. The files that end in `manifest.json` have run manifest for reproducibility. All inputs and details should then be reproducibile from the correct version of `cscm-calibrate` at least as long as all inputs are available, in which case their provenance can be checked.
