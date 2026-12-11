@@ -1,0 +1,39 @@
+{
+ "created": "2026-12-10T16:36:34+0100",
+ "cscm_calibrate": "/storage/no-backup-nac/users/bensan/cscm-esm-runs/ar7_2026/src/cscm_calibrate",
+ "ciceroscm": "/storage/no-backup-nac/users/bensan/cscm-esm-runs/code/ciceroscm-de2a84e/src/ciceroscm",
+ "ciceroscm_version": "0+unknown",
+ "ciceroscm_commit": "de2a84e93f281b933d247dd0eb29e58527120a31",
+ "export_commit": "4e7dfce55ea6a5710ca5418444602a13e782980a",
+ "config_sha256": "2595edda99368c716b54ea23b665b2b6ef1e251f3d8c47accf60efdc54e5418f",
+ "targets_sha256": "c05930b1a61a1db6c631d77ababd9220739ea6b78fa547f38dde71adb29eb4b0",
+ "inputs": {
+  "cmip_prior": {
+   "file": "/storage/no-backup-nac/users/bensan/cscm-esm-runs/prior/cmip_response_prior.npz",
+   "sha256": "c7236029c239ba5d5e73a0e190508b41c520d5eaf70cb47bac577616d2c186fb"
+  }
+ },
+ "forcing_data_sha256": {
+  "1pctCO2_conc_gases_vupdate_2024_WMO_added_new.txt": "4da0ee04a3005db9c4e636d17ee2d08cab9cea560cb0bcfef6ea5c0257ce6eb3",
+  "LUCalbedo_RCMIP_IGCC.txt": "3aa1dc80950a29b725137612b5621177d8401f2c5b8be3efe4d37767200cc3ad",
+  "LUCalbedo_RCMIP_constant_zero_RCMIP3.txt": "dc479039a5a1ea0ca72077583dfeb4f289c76d3e516f3055a6f6d88cc5d163cc",
+  "LUCalbedo_RCMIP_historical_RCMIP3.txt": "745e8736ee1f41c57d6f91f3e032870ebb8130b7b2b64060859e327cbfc138f8",
+  "VOLC_RCMIP_historical_RCMIP3.txt": "1ea8a671bbfcf4008240f7ecbd2ea9bef43e3c0b75c354e19b2dde24e8c68776",
+  "abrupt-4xCO2_conc_gases_vupdate_2024_WMO_added_new.txt": "6126eb59055c89d9b6b3f9487146aa89bfc4fdfef33bb575576c589927c7d050",
+  "annual_averages.csv": "6fa6a3c66a82f829859e49b820b17c698dd9261e7a2ae3abe76b2839e8374dc0",
+  "esm-flat10_em_gases_vupdate_2024_WMO_added_new.txt": "6d5b87e4a4c0556416f1ccdbd50dc740e0dd636f4726b2197c94911ec69d3326",
+  "esm-piControl_em_gases_vupdate_2024_WMO_added_new.txt": "5aab484d9980908577d1603e0bb625f73aa4e300637f3cac64108ca70d598d5c",
+  "gases_vupdate_2024_WMO_added_new.txt": "d2b13547500da9dd9cf25c837e023352280c2bc3d0a322e4615d9f2fde2adf56",
+  "historical_conc_gases_vupdate_2024_WMO_added_new.txt": "18e2087c4e56390aff450f81a6ea6bab7abff52e2dd1c9ecf41a6b86a2114558",
+  "historical_em_gases_vupdate_2024_WMO_added_new.txt": "48430655e0027987cd5aeda16331d137d1c37e527febd51e7eb723708fba10f5",
+  "natemis_CH4_ode_method_from_March2026_vupdate_2024_WMO_added_new.txt": "b13f31459ce2df7cfd0d8d365774b8ec6e1f77acb43de650874e861c4f4d0c26",
+  "natemis_CH4_ode_method_from_Sep2025_updates.txt": "49b826846112bb0e5f3bf2516979f6966d9e5ef76b4d003ac673375f7d24b6c5",
+  "natemis_N2O_ode_method_from_March2026_vupdate_2024_WMO_added_new.txt": "b83e4c09ddfb2aea522d10d601c49907f9e3198d2ebff41dd36d8446b4751d89",
+  "natemis_N2O_ode_method_from_Sep2025_updates.txt": "b6f608faba7418fec5df9fd2509585580f37dcebf48747db7290fe1f12a7bb4f",
+  "piControl_conc_gases_vupdate_2024_WMO_added_new.txt": "9d009f75b064fecd4ce4c052c2e521d20cbb6bdb86dac87dce14e5122f95643b",
+  "solar_RCMIP_historical_RCMIP3.txt": "67f8bb72c1a35ef35958db0b5171ea441df5a4493ca80808fe518049b7b823de"
+ },
+ "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+ "numpy": "2.3.5",
+ "pandas": "2.3.3"
+}
